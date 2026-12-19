@@ -1,15 +1,15 @@
 {
   "unit": {
-    "release": "20261219.0302",
-    "url": "https://github.com/miglourenco/vsthost-updates/releases/download/20261219.0302/vsthost-update-20261219.0302.vsu",
-    "size": 1563017,
-    "notes": "Diagnostic report for support: the unit makes a full health report itself - no SSH, read only, the audio keeps running\nThe report shows what the unit sees on the SoundGrid network: the requests from LV1 and its answers\nAlso: services, the SoundGrid port (link, drops, errors), interrupts and the engine log\nIncludes 20261124.2002: sessions follow the LV1 by name, autosave switch, restart keeps the session"
+    "release": "20261219.0309",
+    "url": "https://github.com/miglourenco/vsthost-updates/releases/download/20261219.0309/vsthost-update-20261219.0309.vsu",
+    "size": 1569050,
+    "notes": "Diagnostic report for support: the unit makes a full health report itself - no SSH, read only, the audio keeps running\nThe report shows the SoundGrid network as the unit sees it: clock master, LV1 and its requests, routing, audio - no computer needed at the console\nAlso: services, the SoundGrid port (link, drops, errors), interrupts and the engine log\nIncludes 20261124.2002: sessions follow the LV1 by name, autosave switch, restart keeps the session"
   },
   "app": {
-    "version": "1.2.10",
-    "windows": "https://github.com/miglourenco/vsthost-updates/releases/download/20261219.0302/VSTHost-Control-1.2.10-Windows-Setup.exe",
-    "mac": "https://github.com/miglourenco/vsthost-updates/releases/download/20261219.0302/VSTHost-Control-1.2.10-macOS.pkg",
-    "page": "https://github.com/miglourenco/vsthost-updates/releases/tag/20261219.0302",
+    "version": "1.2.11",
+    "windows": "https://github.com/miglourenco/vsthost-updates/releases/download/20261219.0309/VSTHost-Control-1.2.11-Windows-Setup.exe",
+    "mac": "https://github.com/miglourenco/vsthost-updates/releases/download/20261219.0309/VSTHost-Control-1.2.11-macOS.pkg",
+    "page": "https://github.com/miglourenco/vsthost-updates/releases/tag/20261219.0309",
     "notes": "SETUP - UNIT - Diagnostic report: saves the unit's report as a text file for 8&Pico\nctltest diag does the same from the command line"
   }
 }
