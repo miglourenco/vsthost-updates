@@ -1,15 +1,15 @@
 {
   "unit": {
-    "release": "20261124.2002",
-    "url": "https://github.com/miglourenco/vsthost-updates/releases/download/20261124.2002/vsthost-update-20261124.2002.vsu",
-    "size": 1558642,
-    "notes": "Sessions follow the LV1 session by its name - needs the Companion Surface driver 0.1.28 or newer in eMotion LV1\nA % in a session name follows many LV1 sessions: Tour_% follows Tour_Lisbon, Tour_v2...\nLoading a session no longer leaves the previous one's names and settings on unused channels\nAutosave can be turned off (SESSIONS)\nRestart the engine comes back on the session it was on\nSessions can be exported to and imported from your computer"
+    "release": "20261219.0302",
+    "url": "https://github.com/miglourenco/vsthost-updates/releases/download/20261219.0302/vsthost-update-20261219.0302.vsu",
+    "size": 1563017,
+    "notes": "Diagnostic report for support: the unit makes a full health report itself - no SSH, read only, the audio keeps running\nThe report shows what the unit sees on the SoundGrid network: the requests from LV1 and its answers\nAlso: services, the SoundGrid port (link, drops, errors), interrupts and the engine log\nIncludes 20261124.2002: sessions follow the LV1 by name, autosave switch, restart keeps the session"
   },
   "app": {
-    "version": "1.2.9",
-    "windows": "https://github.com/miglourenco/vsthost-updates/releases/download/20261124.2002/VSTHost-Control-1.2.9-Windows-Setup.exe",
-    "mac": "https://github.com/miglourenco/vsthost-updates/releases/download/20261124.2002/VSTHost-Control-1.2.9-macOS.pkg",
-    "page": "https://github.com/miglourenco/vsthost-updates/releases/tag/20261124.2002",
-    "notes": "SETUP - SOFTWARE: the unit and the app side by side, one button to update each, and this window when updates are found\nNew SNAPSHOTS and SESSIONS tabs\nSETUP - LATENCY explains TX LATE and sets the L that fixes it\nRestart the engine button in SETUP - UNIT"
+    "version": "1.2.10",
+    "windows": "https://github.com/miglourenco/vsthost-updates/releases/download/20261219.0302/VSTHost-Control-1.2.10-Windows-Setup.exe",
+    "mac": "https://github.com/miglourenco/vsthost-updates/releases/download/20261219.0302/VSTHost-Control-1.2.10-macOS.pkg",
+    "page": "https://github.com/miglourenco/vsthost-updates/releases/tag/20261219.0302",
+    "notes": "SETUP - UNIT - Diagnostic report: saves the unit's report as a text file for 8&Pico\nctltest diag does the same from the command line"
   }
 }
