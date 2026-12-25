@@ -1,15 +1,15 @@
 {
   "unit": {
-    "release": "20261219.1703",
-    "url": "https://github.com/miglourenco/vsthost-updates/releases/download/20261219.1703/vsthost-update-20261219.1703.vsu",
-    "size": 1576210,
-    "notes": "Maintenance - New MAC: every LV1 sees the unit as a new, free device (when a console keeps it grey or in use by another system)\nNo Ethernet pause on the SoundGrid port: a switch can no longer hold the unit's audio\nThe diagnostic report explains the clock LV1 sets (0 = digital is normal for a Generic 64 IO)"
+    "release": "20261225.1802",
+    "url": "https://github.com/miglourenco/vsthost-updates/releases/download/20261225.1802/vsthost-update-20261225.1802.vsu",
+    "size": 1585096,
+    "notes": "When its audio engine is not running, the unit now says why (instead of looking switched off) and can start it again from the app\nA unit set up without its profile file no longer stays off the SoundGrid network after a reboot\nThe diagnostic report also works while the audio engine is not running"
   },
   "app": {
-    "version": "1.2.12",
-    "windows": "https://github.com/miglourenco/vsthost-updates/releases/download/20261219.1703/VSTHost-Control-1.2.12-Windows-Setup.exe",
-    "mac": "https://github.com/miglourenco/vsthost-updates/releases/download/20261219.1703/VSTHost-Control-1.2.12-macOS.pkg",
-    "page": "https://github.com/miglourenco/vsthost-updates/releases/tag/20261219.1703",
-    "notes": "After a new SoundGrid MAC the app finds the same unit again by itself"
+    "version": "1.2.13",
+    "windows": "https://github.com/miglourenco/vsthost-updates/releases/download/20261225.1802/VSTHost-Control-1.2.13-Windows-Setup.exe",
+    "mac": "https://github.com/miglourenco/vsthost-updates/releases/download/20261225.1802/VSTHost-Control-1.2.13-macOS.pkg",
+    "page": "https://github.com/miglourenco/vsthost-updates/releases/tag/20261225.1802",
+    "notes": "NO AUDIO ENGINE window: why the unit's audio engine is not running, with START THE AUDIO ENGINE and the diagnostic report"
   }
 }
