@@ -1,15 +1,15 @@
 {
   "unit": {
-    "release": "20261225.1802",
-    "url": "https://github.com/miglourenco/vsthost-updates/releases/download/20261225.1802/vsthost-update-20261225.1802.vsu",
-    "size": 1585096,
-    "notes": "When its audio engine is not running, the unit now says why (instead of looking switched off) and can start it again from the app\nA unit set up without its profile file no longer stays off the SoundGrid network after a reboot\nThe diagnostic report also works while the audio engine is not running"
+    "release": "20261225.1941",
+    "url": "https://github.com/miglourenco/vsthost-updates/releases/download/20261225.1941/vsthost-update-20261225.1941.vsu",
+    "size": 1600064,
+    "notes": "Racks take the name and colour of the LV1 channel patched to them, external inserts included, and show where they come from and go to (needs the Companion Surface driver 0.1.35 on the LV1)\nStereo pairs on any two racks in a row, and a stereo insert of the LV1 links them by itself when they have no plugins"
   },
   "app": {
-    "version": "1.2.13",
-    "windows": "https://github.com/miglourenco/vsthost-updates/releases/download/20261225.1802/VSTHost-Control-1.2.13-Windows-Setup.exe",
-    "mac": "https://github.com/miglourenco/vsthost-updates/releases/download/20261225.1802/VSTHost-Control-1.2.13-macOS.pkg",
-    "page": "https://github.com/miglourenco/vsthost-updates/releases/tag/20261225.1802",
-    "notes": "NO AUDIO ENGINE window: why the unit's audio engine is not running, with START THE AUDIO ENGINE and the diagnostic report"
+    "version": "1.2.14",
+    "windows": "https://github.com/miglourenco/vsthost-updates/releases/download/20261225.1941/VSTHost-Control-1.2.14-Windows-Setup.exe",
+    "mac": "https://github.com/miglourenco/vsthost-updates/releases/download/20261225.1941/VSTHost-Control-1.2.14-macOS.pkg",
+    "page": "https://github.com/miglourenco/vsthost-updates/releases/tag/20261225.1941",
+    "notes": "Shows the LV1 channel names, colours and patch on the racks, and stereo pairs anywhere: install it together with the unit update"
   }
 }
